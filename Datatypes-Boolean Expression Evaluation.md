@@ -1,9 +1,9 @@
 
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
 
-Name: Dineesh A
+Name: seshan.b
 
-Reg No: 26015651
+Reg No: 26011453
 
 ## 🎯 Aim
 To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
