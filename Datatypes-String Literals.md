@@ -1,6 +1,6 @@
 # Datatypes-Read and Print a String in Python
 
-Name: Dineesh A
+Name: Seshan B
 
 Reg No: 26015651
 
