@@ -13,9 +13,9 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
-Name: Dineesh A
+Name: seshan.B
 
-Reg No: 26015651
+Reg No: 26011453
 
 ```python
 a = int(input("Enter an integer: "))
